@@ -36,7 +36,7 @@ class MainActivity : AppCompatActivity() {
     private val handler = Handler(Looper.getMainLooper())
 
     // Badilisha na URL yako halisi ya Firebase Realtime Database ikihitajika
-    private val firebaseUrl = "https://YOUR-PROJECT-default-rtdb.firebaseio.com/airpods/active_device.json"
+    private val firebaseUrl = "https://airpodsswitcher-default-rtdb.firebaseio.com/airpods/active_device.json"
 
     private val permissionLauncher = registerForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
